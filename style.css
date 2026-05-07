@@ -1,0 +1,295 @@
+/* GENEL AYARLAR */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    /* Mevcut diğer ayarlarınız (font, margin vb.) */
+    font-family: Arial, sans-serif;
+    font-size: large;
+    margin: 0;
+    padding: 0;
+    color: whitesmoke;
+
+    /* Arka plan resmi ayarları */
+    background-image: url('sagokafkef.webp'); /* Buraya resmin yolunu veya linkini yazın */
+    background-repeat: no-repeat; /* Resmin tekrarlanmasını engeller */
+    background-size: cover; /* Resmi tüm ekrana yayar ve doldurur */
+    background-attachment: fixed; /* Sayfa kaydırılsa bile resmin sabit kalmasını sağlar */
+    background-position: center; /* Resmi ortalar */
+}
+
+/* MENÜ TASARIMI */
+nav {
+    background-color: #000435;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #f1ecec;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    padding: 5px 10px;
+}
+
+nav ul li a:hover {
+    color: #8B0000;
+    border-bottom: 2px solid #8B0000;
+}
+
+/* İÇERİK KUTUSU */
+.container {
+    max-width: 900px;
+    margin: 50px auto;
+    background-color: transparent;
+    backdrop-filter: blur(10px);
+    padding: 50px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .2);
+    text-align: center;
+    animation: fadeIn 0.8s ease-in;
+}
+
+.album-img {
+    max-width: 30%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    
+}
+
+.btn {
+    display: inline-block;
+    background: #800000;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 20px;
+    transition: background 0.3s ease;
+}
+
+.btn2 {
+    display: inline-block;
+    background: #800000;
+    color: #fff;
+    padding: 20px 30px;
+    backdrop-filter: blur(0px);
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    transition: background 0.3s ease;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-yt {
+    display: inline-block;
+    background: #FF0000;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 20px;
+    transition: background 0.3s ease;
+}
+
+.btn-ig {
+    display: inline-block;
+    background: #c13584;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 20px;
+    transition: background 0.3s ease;
+}
+
+.btn-x {
+    display: inline-block;
+    background: #1DA1F2;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 20px;
+    transition: background 0.3s ease;
+}
+
+.btn-spotify {
+    display: inline-block;
+    background: #1DB954;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 20px;
+    transition: background 0.3s ease;
+}
+
+.btn-apple {
+    display: inline-block;
+    background: #000000;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 20px;
+    transition: background 0.3s ease;
+}
+
+.btn-tt {
+    display: inline-block;
+    background: #ff0f50;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 20px;
+    transition: background 0.3s ease;
+}
+
+.btn-fc {
+    display: inline-block;
+    background: #1877F2;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 20px;
+    transition: background 0.3s ease;
+}
+
+.btn-sc {
+    display: inline-block;
+    background: #FF5500;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 20px;
+    transition: background 0.3s ease;
+}
+
+.btn-ml {
+    display: inline-block;
+    background: #800000;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 20px;
+    transition: background 0.3s ease;
+}
+
+.btn-album {
+    display: inline-block;
+    background: #1DB954;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 25px;
+    margin-top: 20px;
+    transition: background 0.3s ease;
+}
+
+/* GÖRSEL AYARI */
+.hero-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.btn:hover{
+    transform: scale(1.1); 
+}
+
+.btn2:hover {
+    transform: scale(1.1); 
+} 
+
+.btn-yt:hover{
+    transform: scale(1.1); 
+}
+
+.btn-ig:hover{
+    transform: scale(1.1); 
+}
+
+.btn-x:hover{
+    transform: scale(1.1); 
+}
+
+.btn-spotify:hover{
+    transform: scale(1.1); 
+}
+
+.btn-apple:hover{
+    transform: scale(1.1); 
+}
+
+.btn-tt:hover{
+    transform: scale(1.1); 
+}
+
+.btn-fc:hover{
+    transform: scale(1.1); 
+}
+
+.btn-sc:hover{
+    transform: scale(1.1); 
+}
+
+.btn-ml:hover{
+    transform: scale(1.1); 
+}
+
+.btn-album:hover{
+    transform: scale(1.1); 
+}
+
+strong {
+    color: #800000; 
+}
+
+p { 
+    text-align: justify;
+}
+
+::selection {
+            background: #800000;
+            color: whitesmoke   ;
+}
+
+/* ANİMASYON */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* MOBİL UYUMLULUK */
+@media (max-width: 600px) {
+    .container { width: 90%; padding: 20px; }
+    nav ul li { display: block; margin: 10px 0; }
+}
